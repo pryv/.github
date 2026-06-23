@@ -9,7 +9,7 @@
 <p align="center"><strong>Personal data &amp; privacy management — open source</strong></p>
 
 <p align="center">
-  <a href="https://digitalpublicgoods.net/registry/pryv-io.html"><img alt="Digital Public Good" src="assets/dpg-badge.png"></a>
+  <a href="https://www.digitalpublicgoods.net/r/open-pryvio"><img alt="Digital Public Good" src="assets/dpg-badge.png"></a>
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@ data is isolated and access-controlled independently.
 - **Privacy by design** — consent, access scoping, and audit are first-class.
 - **Self-hostable & open** — run your own core; no vendor lock-in.
 - **Standards-friendly** — JSON over HTTPS, OAuth2-style authorization, typed events.
-- **A [Digital Public Good](https://digitalpublicgoods.net/registry/pryv-io.html).**
+- **A [Digital Public Good](https://www.digitalpublicgoods.net/r/open-pryvio).**
 
 ## Start here
 
